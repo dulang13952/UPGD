@@ -1,3 +1,34 @@
+> **Fork note.** This is a fork of [jgy0/UPGD](https://github.com/jgy0/UPGD),
+> the official code of *A Lightweight Polarization-Guided Plug-in for Underwater
+> Image Enhancement* (Ju et al., **IEEE TCSVT 2025**).
+> The upstream repository does **not** declare a license; all original code
+> remains © its authors. I keep this fork for my own experiments: adapting the
+> polarization plug-in to my self-built underwater polarization dataset
+> (tank-captured, paired GT), plus retraining and evaluation.
+>
+> **本仓库说明**：fork 自 jgy0/UPGD（TCSVT 2025 官方实现）。上游未声明许可证，
+> 原有代码版权归原作者。我在此基础上新增 `puie_ppm/`、`ushape_ppm/` 两个模块，
+> 完成数据接口改造与重训，日志与结果可视化放在对应目录内。
+
+## 我的改动 My changes
+
+- `puie_ppm/` — PUIE 主干适配自建数据集（数据接口改造、重训），含训练日志与结果可视化
+- `ushape_ppm/` — U-shape 主干同上
+- 输出可视化位于各模块的 `results/` 与 `img/` 目录
+
+## 我的复现结果 My results
+
+合成数据集（自建，场景隔离划分）:
+
+| 配置 | PSNR | SSIM |
+|---|---|---|
+| 原始 PUIE（官方权重） | 14.54 | 0.583 |
+| 微调主干（关插件） | 16.45 | 0.600 |
+| 微调主干 + 插件 | 18.11 | 0.520 |
+
+插件净增益 **+1.66 dB**，方向与原文一致；SSIM 下降的原因见论文讨论。
+
+---
 
 A Lightweight Polarization-Guided Plug-in for Underwater Image
 Enhancement
