@@ -1,0 +1,30 @@
+/home/zhang/anaconda3/envs/puie_ppm/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Namespace(testBatchSize=1, gpu_mode=True, threads=2, seed=123, device='cuda:0', input_dir='data/PUIE_test3/test/image', polar='data/PUIE_test3/test/polar', output='results/test3_mp', sample_out='sample', reference_out='synthfull', model='weights/synth_full/model_best.pth', use_ppm=1, sample_mode='mp', samples=1, save_samples=0)
+===> Loading datasets
+===> Building model
+Pre-trained model loaded (weights/synth_full/model_best.pth); missing=0, unexpected=0
+[ WARN:0@1.926] global loadsave.cpp:848 imwrite_ Unsupported depth image for selected encoder is fallbacked to CV_8U.
+===> Processing: 埃菲尔铁塔_2ml.png || Timer: 0.2856 sec.
+===> Image: 埃菲尔铁塔_2ml.png || Forward: 0.0001 sec || Sampling: 0.3072 sec || Total: 0.3073 sec
+===> Params: total=16.651M | ppm=0.013M | polar_encoders=0.522M
+===> Processing: 埃菲尔铁塔_6ml.png || Timer: 0.0326 sec.
+===> Image: 埃菲尔铁塔_6ml.png || Forward: 0.0000 sec || Sampling: 0.0326 sec || Total: 0.0326 sec
+===> Processing: 埃菲尔铁塔_9ml.png || Timer: 0.0325 sec.
+===> Image: 埃菲尔铁塔_9ml.png || Forward: 0.0000 sec || Sampling: 0.0326 sec || Total: 0.0326 sec
+===> Processing: 大红门_2ml.png || Timer: 0.0325 sec.
+===> Image: 大红门_2ml.png || Forward: 0.0000 sec || Sampling: 0.0326 sec || Total: 0.0326 sec
+===> Processing: 大红门_3.8ml.png || Timer: 0.0326 sec.
+===> Image: 大红门_3.8ml.png || Forward: 0.0000 sec || Sampling: 0.0326 sec || Total: 0.0326 sec
+===> Processing: 大红门_4.6ml.png || Timer: 0.0326 sec.
+===> Image: 大红门_4.6ml.png || Forward: 0.0000 sec || Sampling: 0.0326 sec || Total: 0.0326 sec
+===> Processing: 大红门_5.6ml.png || Timer: 0.0325 sec.
+===> Image: 大红门_5.6ml.png || Forward: 0.0000 sec || Sampling: 0.0326 sec || Total: 0.0326 sec
+===> Processing: 斗战胜佛_2ml.png || Timer: 0.0326 sec.
+===> Image: 斗战胜佛_2ml.png || Forward: 0.0000 sec || Sampling: 0.0326 sec || Total: 0.0327 sec
+===> Processing: 斗战胜佛_3.8ml.png || Timer: 0.0325 sec.
+===> Image: 斗战胜佛_3.8ml.png || Forward: 0.0000 sec || Sampling: 0.0326 sec || Total: 0.0326 sec
+===> Processing: 斗战胜佛_4.6ml.png || Timer: 0.0325 sec.
+===> Image: 斗战胜佛_4.6ml.png || Forward: 0.0000 sec || Sampling: 0.0325 sec || Total: 0.0325 sec
+===> Processing: 斗战胜佛_5.6ml.png || Timer: 0.0325 sec.
+===> Image: 斗战胜佛_5.6ml.png || Forward: 0.0000 sec || Sampling: 0.0325 sec || Total: 0.0326 sec

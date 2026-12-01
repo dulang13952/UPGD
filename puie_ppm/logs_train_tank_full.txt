@@ -1,0 +1,1248 @@
+/home/zhang/anaconda3/envs/puie_ppm/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Namespace(device='cuda:0', batchSize=16, nEpochs=50, snapshots=2, start_iter=1, lr=0.0001, data_dir='data/PUIE_tank/train', label_train_dataset='label', data_train_dataset='image', polar_train_dataset='polar', patch_size=256, save_folder='weights/tank_full/', gpu_mode=True, threads=4, decay=10, gamma=0.5, seed=123, data_augmentation=True, val_dir='data/PUIE_tank/test', val_interval=1, model='puie.pth', use_ppm=1, freeze_base=0)
+===> Loading datasets
+===> Loading pretrained model from puie.pth
+===> freeze_base=0: 全参数微调，共 244 个参数可训练
+===> Epoch[1](1/22): Loss: 2.4082 || Learning rate: lr=0.0001 || Timer: 2.5533 sec.
+===> Epoch[1](2/22): Loss: 1.0813 || Learning rate: lr=0.0001 || Timer: 0.2368 sec.
+===> Epoch[1](3/22): Loss: 0.7034 || Learning rate: lr=0.0001 || Timer: 0.2366 sec.
+===> Epoch[1](4/22): Loss: 0.5114 || Learning rate: lr=0.0001 || Timer: 0.2363 sec.
+===> Epoch[1](5/22): Loss: 0.3571 || Learning rate: lr=0.0001 || Timer: 0.2362 sec.
+===> Epoch[1](6/22): Loss: 0.2670 || Learning rate: lr=0.0001 || Timer: 0.2363 sec.
+===> Epoch[1](7/22): Loss: 0.2512 || Learning rate: lr=0.0001 || Timer: 0.2361 sec.
+===> Epoch[1](8/22): Loss: 0.2571 || Learning rate: lr=0.0001 || Timer: 0.2364 sec.
+===> Epoch[1](9/22): Loss: 0.2220 || Learning rate: lr=0.0001 || Timer: 0.2361 sec.
+===> Epoch[1](10/22): Loss: 0.2029 || Learning rate: lr=0.0001 || Timer: 0.2362 sec.
+===> Epoch[1](11/22): Loss: 0.1723 || Learning rate: lr=0.0001 || Timer: 0.2363 sec.
+===> Epoch[1](12/22): Loss: 0.1534 || Learning rate: lr=0.0001 || Timer: 0.2362 sec.
+===> Epoch[1](13/22): Loss: 0.1493 || Learning rate: lr=0.0001 || Timer: 0.2363 sec.
+===> Epoch[1](14/22): Loss: 0.1401 || Learning rate: lr=0.0001 || Timer: 0.2362 sec.
+===> Epoch[1](15/22): Loss: 0.1258 || Learning rate: lr=0.0001 || Timer: 0.2361 sec.
+===> Epoch[1](16/22): Loss: 0.1064 || Learning rate: lr=0.0001 || Timer: 0.2361 sec.
+===> Epoch[1](17/22): Loss: 0.0940 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[1](18/22): Loss: 0.0779 || Learning rate: lr=0.0001 || Timer: 0.2350 sec.
+===> Epoch[1](19/22): Loss: 0.0699 || Learning rate: lr=0.0001 || Timer: 0.2351 sec.
+===> Epoch[1](20/22): Loss: 0.0761 || Learning rate: lr=0.0001 || Timer: 0.2353 sec.
+===> Epoch[1](21/22): Loss: 0.0531 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[1](22/22): Loss: 0.0524 || Learning rate: lr=0.0001 || Timer: 1.4158 sec.
+===> Epoch 1 Complete: Avg. Loss: 0.3424
+===> Validation Loss: 0.0311
+Checkpoint saved to weights/tank_full/model_best.pth
+Checkpoint saved to weights/tank_full/epoch_1.pth
+===> Epoch[2](1/22): Loss: 0.0482 || Learning rate: lr=0.0001 || Timer: 0.2387 sec.
+===> Epoch[2](2/22): Loss: 0.0522 || Learning rate: lr=0.0001 || Timer: 0.2365 sec.
+===> Epoch[2](3/22): Loss: 0.0527 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[2](4/22): Loss: 0.0466 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[2](5/22): Loss: 0.0551 || Learning rate: lr=0.0001 || Timer: 0.2353 sec.
+===> Epoch[2](6/22): Loss: 0.0472 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[2](7/22): Loss: 0.0599 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[2](8/22): Loss: 0.0573 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[2](9/22): Loss: 0.0513 || Learning rate: lr=0.0001 || Timer: 0.2352 sec.
+===> Epoch[2](10/22): Loss: 0.0545 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[2](11/22): Loss: 0.0499 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[2](12/22): Loss: 0.0414 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[2](13/22): Loss: 0.0318 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[2](14/22): Loss: 0.0427 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[2](15/22): Loss: 0.0456 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[2](16/22): Loss: 0.0346 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[2](17/22): Loss: 0.0388 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[2](18/22): Loss: 0.0404 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[2](19/22): Loss: 0.0362 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[2](20/22): Loss: 0.0305 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[2](21/22): Loss: 0.0283 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[2](22/22): Loss: 0.0388 || Learning rate: lr=0.0001 || Timer: 0.1324 sec.
+===> Epoch 2 Complete: Avg. Loss: 0.0447
+===> Validation Loss: 0.0262
+Checkpoint saved to weights/tank_full/model_best.pth
+===> Epoch[3](1/22): Loss: 0.0335 || Learning rate: lr=0.0001 || Timer: 0.2370 sec.
+===> Epoch[3](2/22): Loss: 0.0346 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[3](3/22): Loss: 0.0331 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[3](4/22): Loss: 0.0219 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[3](5/22): Loss: 0.0324 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[3](6/22): Loss: 0.0324 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[3](7/22): Loss: 0.0327 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[3](8/22): Loss: 0.0226 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[3](9/22): Loss: 0.0346 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[3](10/22): Loss: 0.0293 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[3](11/22): Loss: 0.0344 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[3](12/22): Loss: 0.0358 || Learning rate: lr=0.0001 || Timer: 0.2362 sec.
+===> Epoch[3](13/22): Loss: 0.0297 || Learning rate: lr=0.0001 || Timer: 0.2364 sec.
+===> Epoch[3](14/22): Loss: 0.0368 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[3](15/22): Loss: 0.0245 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[3](16/22): Loss: 0.0244 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[3](17/22): Loss: 0.0337 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[3](18/22): Loss: 0.0277 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[3](19/22): Loss: 0.0234 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[3](20/22): Loss: 0.0279 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[3](21/22): Loss: 0.0298 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[3](22/22): Loss: 0.0222 || Learning rate: lr=0.0001 || Timer: 0.1322 sec.
+===> Epoch 3 Complete: Avg. Loss: 0.0299
+===> Validation Loss: 0.0233
+Checkpoint saved to weights/tank_full/model_best.pth
+Checkpoint saved to weights/tank_full/epoch_3.pth
+===> Epoch[4](1/22): Loss: 0.0238 || Learning rate: lr=0.0001 || Timer: 0.2371 sec.
+===> Epoch[4](2/22): Loss: 0.0252 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[4](3/22): Loss: 0.0328 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[4](4/22): Loss: 0.0193 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[4](5/22): Loss: 0.0260 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[4](6/22): Loss: 0.0291 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[4](7/22): Loss: 0.0269 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[4](8/22): Loss: 0.0201 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[4](9/22): Loss: 0.0258 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[4](10/22): Loss: 0.0235 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[4](11/22): Loss: 0.0352 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[4](12/22): Loss: 0.0303 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[4](13/22): Loss: 0.0319 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[4](14/22): Loss: 0.0403 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[4](15/22): Loss: 0.0311 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[4](16/22): Loss: 0.0305 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[4](17/22): Loss: 0.0238 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[4](18/22): Loss: 0.0236 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[4](19/22): Loss: 0.0271 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[4](20/22): Loss: 0.0206 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[4](21/22): Loss: 0.0273 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[4](22/22): Loss: 0.0244 || Learning rate: lr=0.0001 || Timer: 0.1324 sec.
+===> Epoch 4 Complete: Avg. Loss: 0.0272
+===> Validation Loss: 0.0206
+Checkpoint saved to weights/tank_full/model_best.pth
+===> Epoch[5](1/22): Loss: 0.0313 || Learning rate: lr=0.0001 || Timer: 0.2366 sec.
+===> Epoch[5](2/22): Loss: 0.0286 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[5](3/22): Loss: 0.0313 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[5](4/22): Loss: 0.0280 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[5](5/22): Loss: 0.0244 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[5](6/22): Loss: 0.0183 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[5](7/22): Loss: 0.0242 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[5](8/22): Loss: 0.0233 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[5](9/22): Loss: 0.0260 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[5](10/22): Loss: 0.0189 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[5](11/22): Loss: 0.0195 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[5](12/22): Loss: 0.0269 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[5](13/22): Loss: 0.0289 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[5](14/22): Loss: 0.0161 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[5](15/22): Loss: 0.0231 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[5](16/22): Loss: 0.0172 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[5](17/22): Loss: 0.0263 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[5](18/22): Loss: 0.0329 || Learning rate: lr=0.0001 || Timer: 0.2354 sec.
+===> Epoch[5](19/22): Loss: 0.0239 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[5](20/22): Loss: 0.0205 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[5](21/22): Loss: 0.0269 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[5](22/22): Loss: 0.0226 || Learning rate: lr=0.0001 || Timer: 0.1322 sec.
+===> Epoch 5 Complete: Avg. Loss: 0.0245
+===> Validation Loss: 0.0216
+Checkpoint saved to weights/tank_full/epoch_5.pth
+===> Epoch[6](1/22): Loss: 0.0239 || Learning rate: lr=0.0001 || Timer: 0.2369 sec.
+===> Epoch[6](2/22): Loss: 0.0236 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[6](3/22): Loss: 0.0218 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[6](4/22): Loss: 0.0163 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[6](5/22): Loss: 0.0268 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[6](6/22): Loss: 0.0192 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[6](7/22): Loss: 0.0174 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[6](8/22): Loss: 0.0269 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[6](9/22): Loss: 0.0195 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[6](10/22): Loss: 0.0286 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[6](11/22): Loss: 0.0305 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[6](12/22): Loss: 0.0250 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[6](13/22): Loss: 0.0208 || Learning rate: lr=0.0001 || Timer: 0.2362 sec.
+===> Epoch[6](14/22): Loss: 0.0300 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[6](15/22): Loss: 0.0234 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[6](16/22): Loss: 0.0209 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[6](17/22): Loss: 0.0223 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[6](18/22): Loss: 0.0238 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[6](19/22): Loss: 0.0213 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[6](20/22): Loss: 0.0283 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[6](21/22): Loss: 0.0186 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[6](22/22): Loss: 0.0257 || Learning rate: lr=0.0001 || Timer: 0.1323 sec.
+===> Epoch 6 Complete: Avg. Loss: 0.0234
+===> Validation Loss: 0.0183
+Checkpoint saved to weights/tank_full/model_best.pth
+===> Epoch[7](1/22): Loss: 0.0263 || Learning rate: lr=0.0001 || Timer: 0.2371 sec.
+===> Epoch[7](2/22): Loss: 0.0237 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[7](3/22): Loss: 0.0224 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[7](4/22): Loss: 0.0189 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[7](5/22): Loss: 0.0199 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[7](6/22): Loss: 0.0222 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[7](7/22): Loss: 0.0210 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[7](8/22): Loss: 0.0220 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[7](9/22): Loss: 0.0161 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[7](10/22): Loss: 0.0172 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[7](11/22): Loss: 0.0227 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[7](12/22): Loss: 0.0273 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[7](13/22): Loss: 0.0157 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[7](14/22): Loss: 0.0210 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[7](15/22): Loss: 0.0228 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[7](16/22): Loss: 0.0207 || Learning rate: lr=0.0001 || Timer: 0.2361 sec.
+===> Epoch[7](17/22): Loss: 0.0323 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[7](18/22): Loss: 0.0200 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[7](19/22): Loss: 0.0211 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[7](20/22): Loss: 0.0254 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[7](21/22): Loss: 0.0187 || Learning rate: lr=0.0001 || Timer: 0.2355 sec.
+===> Epoch[7](22/22): Loss: 0.0198 || Learning rate: lr=0.0001 || Timer: 0.1323 sec.
+===> Epoch 7 Complete: Avg. Loss: 0.0217
+===> Validation Loss: 0.0207
+Checkpoint saved to weights/tank_full/epoch_7.pth
+===> Epoch[8](1/22): Loss: 0.0245 || Learning rate: lr=0.0001 || Timer: 0.2375 sec.
+===> Epoch[8](2/22): Loss: 0.0204 || Learning rate: lr=0.0001 || Timer: 0.2361 sec.
+===> Epoch[8](3/22): Loss: 0.0156 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[8](4/22): Loss: 0.0232 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](5/22): Loss: 0.0184 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](6/22): Loss: 0.0212 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](7/22): Loss: 0.0280 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[8](8/22): Loss: 0.0225 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](9/22): Loss: 0.0224 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[8](10/22): Loss: 0.0197 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](11/22): Loss: 0.0207 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](12/22): Loss: 0.0287 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[8](13/22): Loss: 0.0178 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[8](14/22): Loss: 0.0193 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](15/22): Loss: 0.0140 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](16/22): Loss: 0.0207 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[8](17/22): Loss: 0.0160 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](18/22): Loss: 0.0214 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](19/22): Loss: 0.0226 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[8](20/22): Loss: 0.0184 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[8](21/22): Loss: 0.0265 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[8](22/22): Loss: 0.0412 || Learning rate: lr=0.0001 || Timer: 0.1324 sec.
+===> Epoch 8 Complete: Avg. Loss: 0.0220
+===> Validation Loss: 0.0201
+===> Epoch[9](1/22): Loss: 0.0186 || Learning rate: lr=0.0001 || Timer: 0.2375 sec.
+===> Epoch[9](2/22): Loss: 0.0202 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[9](3/22): Loss: 0.0251 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[9](4/22): Loss: 0.0246 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[9](5/22): Loss: 0.0181 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[9](6/22): Loss: 0.0224 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[9](7/22): Loss: 0.0271 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[9](8/22): Loss: 0.0204 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[9](9/22): Loss: 0.0210 || Learning rate: lr=0.0001 || Timer: 0.2365 sec.
+===> Epoch[9](10/22): Loss: 0.0208 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[9](11/22): Loss: 0.0228 || Learning rate: lr=0.0001 || Timer: 0.2361 sec.
+===> Epoch[9](12/22): Loss: 0.0166 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[9](13/22): Loss: 0.0266 || Learning rate: lr=0.0001 || Timer: 0.2364 sec.
+===> Epoch[9](14/22): Loss: 0.0151 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[9](15/22): Loss: 0.0214 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[9](16/22): Loss: 0.0162 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[9](17/22): Loss: 0.0203 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[9](18/22): Loss: 0.0202 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[9](19/22): Loss: 0.0201 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[9](20/22): Loss: 0.0176 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[9](21/22): Loss: 0.0184 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[9](22/22): Loss: 0.0203 || Learning rate: lr=0.0001 || Timer: 0.1325 sec.
+===> Epoch 9 Complete: Avg. Loss: 0.0206
+===> Validation Loss: 0.0182
+Checkpoint saved to weights/tank_full/model_best.pth
+Checkpoint saved to weights/tank_full/epoch_9.pth
+===> Epoch[10](1/22): Loss: 0.0178 || Learning rate: lr=0.0001 || Timer: 0.2374 sec.
+===> Epoch[10](2/22): Loss: 0.0227 || Learning rate: lr=0.0001 || Timer: 0.2363 sec.
+===> Epoch[10](3/22): Loss: 0.0234 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[10](4/22): Loss: 0.0193 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[10](5/22): Loss: 0.0183 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[10](6/22): Loss: 0.0345 || Learning rate: lr=0.0001 || Timer: 0.2360 sec.
+===> Epoch[10](7/22): Loss: 0.0175 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[10](8/22): Loss: 0.0205 || Learning rate: lr=0.0001 || Timer: 0.2357 sec.
+===> Epoch[10](9/22): Loss: 0.0184 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[10](10/22): Loss: 0.0168 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[10](11/22): Loss: 0.0193 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[10](12/22): Loss: 0.0237 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[10](13/22): Loss: 0.0218 || Learning rate: lr=0.0001 || Timer: 0.2356 sec.
+===> Epoch[10](14/22): Loss: 0.0158 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[10](15/22): Loss: 0.0244 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[10](16/22): Loss: 0.0162 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[10](17/22): Loss: 0.0143 || Learning rate: lr=0.0001 || Timer: 0.2361 sec.
+===> Epoch[10](18/22): Loss: 0.0212 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[10](19/22): Loss: 0.0254 || Learning rate: lr=0.0001 || Timer: 0.2358 sec.
+===> Epoch[10](20/22): Loss: 0.0185 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[10](21/22): Loss: 0.0163 || Learning rate: lr=0.0001 || Timer: 0.2359 sec.
+===> Epoch[10](22/22): Loss: 0.0248 || Learning rate: lr=0.0001 || Timer: 0.1324 sec.
+===> Epoch 10 Complete: Avg. Loss: 0.0205
+===> Validation Loss: 0.0223
+===> Epoch[11](1/22): Loss: 0.0167 || Learning rate: lr=5e-05 || Timer: 0.2376 sec.
+===> Epoch[11](2/22): Loss: 0.0262 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[11](3/22): Loss: 0.0200 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[11](4/22): Loss: 0.0205 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[11](5/22): Loss: 0.0160 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[11](6/22): Loss: 0.0163 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[11](7/22): Loss: 0.0159 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[11](8/22): Loss: 0.0198 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[11](9/22): Loss: 0.0120 || Learning rate: lr=5e-05 || Timer: 0.2364 sec.
+===> Epoch[11](10/22): Loss: 0.0226 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[11](11/22): Loss: 0.0216 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[11](12/22): Loss: 0.0187 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[11](13/22): Loss: 0.0260 || Learning rate: lr=5e-05 || Timer: 0.2364 sec.
+===> Epoch[11](14/22): Loss: 0.0136 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[11](15/22): Loss: 0.0161 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[11](16/22): Loss: 0.0234 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[11](17/22): Loss: 0.0264 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[11](18/22): Loss: 0.0199 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[11](19/22): Loss: 0.0220 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[11](20/22): Loss: 0.0288 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[11](21/22): Loss: 0.0176 || Learning rate: lr=5e-05 || Timer: 0.2357 sec.
+===> Epoch[11](22/22): Loss: 0.0258 || Learning rate: lr=5e-05 || Timer: 0.1325 sec.
+===> Epoch 11 Complete: Avg. Loss: 0.0203
+===> Validation Loss: 0.0176
+Checkpoint saved to weights/tank_full/model_best.pth
+Checkpoint saved to weights/tank_full/epoch_11.pth
+===> Epoch[12](1/22): Loss: 0.0139 || Learning rate: lr=5e-05 || Timer: 0.2369 sec.
+===> Epoch[12](2/22): Loss: 0.0201 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[12](3/22): Loss: 0.0158 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[12](4/22): Loss: 0.0175 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[12](5/22): Loss: 0.0200 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[12](6/22): Loss: 0.0192 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[12](7/22): Loss: 0.0275 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[12](8/22): Loss: 0.0188 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[12](9/22): Loss: 0.0219 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[12](10/22): Loss: 0.0236 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[12](11/22): Loss: 0.0222 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[12](12/22): Loss: 0.0212 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[12](13/22): Loss: 0.0196 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[12](14/22): Loss: 0.0196 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[12](15/22): Loss: 0.0167 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[12](16/22): Loss: 0.0173 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[12](17/22): Loss: 0.0149 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[12](18/22): Loss: 0.0139 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[12](19/22): Loss: 0.0157 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[12](20/22): Loss: 0.0189 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[12](21/22): Loss: 0.0195 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[12](22/22): Loss: 0.0327 || Learning rate: lr=5e-05 || Timer: 0.1325 sec.
+===> Epoch 12 Complete: Avg. Loss: 0.0196
+===> Validation Loss: 0.0204
+===> Epoch[13](1/22): Loss: 0.0151 || Learning rate: lr=5e-05 || Timer: 0.2369 sec.
+===> Epoch[13](2/22): Loss: 0.0215 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[13](3/22): Loss: 0.0202 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[13](4/22): Loss: 0.0138 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[13](5/22): Loss: 0.0196 || Learning rate: lr=5e-05 || Timer: 0.2364 sec.
+===> Epoch[13](6/22): Loss: 0.0203 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[13](7/22): Loss: 0.0183 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[13](8/22): Loss: 0.0148 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[13](9/22): Loss: 0.0226 || Learning rate: lr=5e-05 || Timer: 0.2367 sec.
+===> Epoch[13](10/22): Loss: 0.0196 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[13](11/22): Loss: 0.0199 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[13](12/22): Loss: 0.0154 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[13](13/22): Loss: 0.0233 || Learning rate: lr=5e-05 || Timer: 0.2364 sec.
+===> Epoch[13](14/22): Loss: 0.0171 || Learning rate: lr=5e-05 || Timer: 0.2364 sec.
+===> Epoch[13](15/22): Loss: 0.0191 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[13](16/22): Loss: 0.0217 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[13](17/22): Loss: 0.0214 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[13](18/22): Loss: 0.0162 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[13](19/22): Loss: 0.0213 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[13](20/22): Loss: 0.0155 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[13](21/22): Loss: 0.0209 || Learning rate: lr=5e-05 || Timer: 0.2357 sec.
+===> Epoch[13](22/22): Loss: 0.0220 || Learning rate: lr=5e-05 || Timer: 0.1326 sec.
+===> Epoch 13 Complete: Avg. Loss: 0.0191
+===> Validation Loss: 0.0186
+Checkpoint saved to weights/tank_full/epoch_13.pth
+===> Epoch[14](1/22): Loss: 0.0181 || Learning rate: lr=5e-05 || Timer: 0.2371 sec.
+===> Epoch[14](2/22): Loss: 0.0197 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[14](3/22): Loss: 0.0177 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[14](4/22): Loss: 0.0255 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[14](5/22): Loss: 0.0225 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[14](6/22): Loss: 0.0138 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[14](7/22): Loss: 0.0165 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[14](8/22): Loss: 0.0155 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[14](9/22): Loss: 0.0219 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[14](10/22): Loss: 0.0165 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[14](11/22): Loss: 0.0154 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[14](12/22): Loss: 0.0231 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[14](13/22): Loss: 0.0140 || Learning rate: lr=5e-05 || Timer: 0.2364 sec.
+===> Epoch[14](14/22): Loss: 0.0232 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[14](15/22): Loss: 0.0164 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[14](16/22): Loss: 0.0249 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[14](17/22): Loss: 0.0240 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[14](18/22): Loss: 0.0169 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[14](19/22): Loss: 0.0194 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[14](20/22): Loss: 0.0172 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[14](21/22): Loss: 0.0191 || Learning rate: lr=5e-05 || Timer: 0.2357 sec.
+===> Epoch[14](22/22): Loss: 0.0170 || Learning rate: lr=5e-05 || Timer: 0.1326 sec.
+===> Epoch 14 Complete: Avg. Loss: 0.0190
+===> Validation Loss: 0.0175
+Checkpoint saved to weights/tank_full/model_best.pth
+===> Epoch[15](1/22): Loss: 0.0200 || Learning rate: lr=5e-05 || Timer: 0.2376 sec.
+===> Epoch[15](2/22): Loss: 0.0160 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[15](3/22): Loss: 0.0185 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[15](4/22): Loss: 0.0167 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[15](5/22): Loss: 0.0154 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[15](6/22): Loss: 0.0163 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[15](7/22): Loss: 0.0187 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[15](8/22): Loss: 0.0150 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[15](9/22): Loss: 0.0221 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[15](10/22): Loss: 0.0258 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[15](11/22): Loss: 0.0166 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[15](12/22): Loss: 0.0169 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[15](13/22): Loss: 0.0233 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[15](14/22): Loss: 0.0146 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[15](15/22): Loss: 0.0151 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[15](16/22): Loss: 0.0257 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[15](17/22): Loss: 0.0227 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[15](18/22): Loss: 0.0259 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[15](19/22): Loss: 0.0180 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[15](20/22): Loss: 0.0209 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[15](21/22): Loss: 0.0215 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[15](22/22): Loss: 0.0164 || Learning rate: lr=5e-05 || Timer: 0.1323 sec.
+===> Epoch 15 Complete: Avg. Loss: 0.0192
+===> Validation Loss: 0.0177
+Checkpoint saved to weights/tank_full/epoch_15.pth
+===> Epoch[16](1/22): Loss: 0.0216 || Learning rate: lr=5e-05 || Timer: 0.2373 sec.
+===> Epoch[16](2/22): Loss: 0.0193 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[16](3/22): Loss: 0.0112 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[16](4/22): Loss: 0.0172 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[16](5/22): Loss: 0.0223 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[16](6/22): Loss: 0.0214 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[16](7/22): Loss: 0.0157 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[16](8/22): Loss: 0.0184 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[16](9/22): Loss: 0.0142 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[16](10/22): Loss: 0.0217 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[16](11/22): Loss: 0.0126 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[16](12/22): Loss: 0.0182 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[16](13/22): Loss: 0.0159 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[16](14/22): Loss: 0.0159 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[16](15/22): Loss: 0.0181 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[16](16/22): Loss: 0.0173 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[16](17/22): Loss: 0.0169 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[16](18/22): Loss: 0.0142 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[16](19/22): Loss: 0.0227 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[16](20/22): Loss: 0.0271 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[16](21/22): Loss: 0.0219 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[16](22/22): Loss: 0.0143 || Learning rate: lr=5e-05 || Timer: 0.1325 sec.
+===> Epoch 16 Complete: Avg. Loss: 0.0181
+===> Validation Loss: 0.0164
+Checkpoint saved to weights/tank_full/model_best.pth
+===> Epoch[17](1/22): Loss: 0.0211 || Learning rate: lr=5e-05 || Timer: 0.2372 sec.
+===> Epoch[17](2/22): Loss: 0.0181 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[17](3/22): Loss: 0.0195 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[17](4/22): Loss: 0.0160 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[17](5/22): Loss: 0.0160 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[17](6/22): Loss: 0.0164 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[17](7/22): Loss: 0.0166 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[17](8/22): Loss: 0.0138 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[17](9/22): Loss: 0.0159 || Learning rate: lr=5e-05 || Timer: 0.2358 sec.
+===> Epoch[17](10/22): Loss: 0.0230 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[17](11/22): Loss: 0.0251 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[17](12/22): Loss: 0.0202 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[17](13/22): Loss: 0.0156 || Learning rate: lr=5e-05 || Timer: 0.2364 sec.
+===> Epoch[17](14/22): Loss: 0.0172 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[17](15/22): Loss: 0.0209 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[17](16/22): Loss: 0.0239 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[17](17/22): Loss: 0.0175 || Learning rate: lr=5e-05 || Timer: 0.2366 sec.
+===> Epoch[17](18/22): Loss: 0.0136 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[17](19/22): Loss: 0.0202 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[17](20/22): Loss: 0.0133 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[17](21/22): Loss: 0.0173 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[17](22/22): Loss: 0.0148 || Learning rate: lr=5e-05 || Timer: 0.1326 sec.
+===> Epoch 17 Complete: Avg. Loss: 0.0180
+===> Validation Loss: 0.0163
+Checkpoint saved to weights/tank_full/model_best.pth
+Checkpoint saved to weights/tank_full/epoch_17.pth
+===> Epoch[18](1/22): Loss: 0.0250 || Learning rate: lr=5e-05 || Timer: 0.2374 sec.
+===> Epoch[18](2/22): Loss: 0.0188 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[18](3/22): Loss: 0.0214 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[18](4/22): Loss: 0.0175 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[18](5/22): Loss: 0.0155 || Learning rate: lr=5e-05 || Timer: 0.2365 sec.
+===> Epoch[18](6/22): Loss: 0.0169 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[18](7/22): Loss: 0.0214 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[18](8/22): Loss: 0.0144 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[18](9/22): Loss: 0.0166 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[18](10/22): Loss: 0.0201 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[18](11/22): Loss: 0.0158 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[18](12/22): Loss: 0.0182 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[18](13/22): Loss: 0.0125 || Learning rate: lr=5e-05 || Timer: 0.2365 sec.
+===> Epoch[18](14/22): Loss: 0.0201 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[18](15/22): Loss: 0.0181 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[18](16/22): Loss: 0.0189 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[18](17/22): Loss: 0.0204 || Learning rate: lr=5e-05 || Timer: 0.2367 sec.
+===> Epoch[18](18/22): Loss: 0.0202 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[18](19/22): Loss: 0.0224 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[18](20/22): Loss: 0.0154 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[18](21/22): Loss: 0.0179 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[18](22/22): Loss: 0.0206 || Learning rate: lr=5e-05 || Timer: 0.1326 sec.
+===> Epoch 18 Complete: Avg. Loss: 0.0185
+===> Validation Loss: 0.0176
+===> Epoch[19](1/22): Loss: 0.0225 || Learning rate: lr=5e-05 || Timer: 0.2373 sec.
+===> Epoch[19](2/22): Loss: 0.0177 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[19](3/22): Loss: 0.0138 || Learning rate: lr=5e-05 || Timer: 0.2365 sec.
+===> Epoch[19](4/22): Loss: 0.0195 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[19](5/22): Loss: 0.0189 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[19](6/22): Loss: 0.0193 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[19](7/22): Loss: 0.0203 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[19](8/22): Loss: 0.0164 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[19](9/22): Loss: 0.0190 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[19](10/22): Loss: 0.0227 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[19](11/22): Loss: 0.0165 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[19](12/22): Loss: 0.0156 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[19](13/22): Loss: 0.0169 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[19](14/22): Loss: 0.0171 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[19](15/22): Loss: 0.0231 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[19](16/22): Loss: 0.0180 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[19](17/22): Loss: 0.0169 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[19](18/22): Loss: 0.0234 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[19](19/22): Loss: 0.0201 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[19](20/22): Loss: 0.0126 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[19](21/22): Loss: 0.0175 || Learning rate: lr=5e-05 || Timer: 0.2359 sec.
+===> Epoch[19](22/22): Loss: 0.0175 || Learning rate: lr=5e-05 || Timer: 0.1324 sec.
+===> Epoch 19 Complete: Avg. Loss: 0.0184
+===> Validation Loss: 0.0170
+Checkpoint saved to weights/tank_full/epoch_19.pth
+===> Epoch[20](1/22): Loss: 0.0191 || Learning rate: lr=5e-05 || Timer: 0.2375 sec.
+===> Epoch[20](2/22): Loss: 0.0124 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[20](3/22): Loss: 0.0202 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[20](4/22): Loss: 0.0141 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[20](5/22): Loss: 0.0157 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](6/22): Loss: 0.0175 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[20](7/22): Loss: 0.0211 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[20](8/22): Loss: 0.0161 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](9/22): Loss: 0.0177 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](10/22): Loss: 0.0194 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[20](11/22): Loss: 0.0206 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](12/22): Loss: 0.0206 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[20](13/22): Loss: 0.0169 || Learning rate: lr=5e-05 || Timer: 0.2361 sec.
+===> Epoch[20](14/22): Loss: 0.0242 || Learning rate: lr=5e-05 || Timer: 0.2363 sec.
+===> Epoch[20](15/22): Loss: 0.0147 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](16/22): Loss: 0.0119 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](17/22): Loss: 0.0178 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](18/22): Loss: 0.0158 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](19/22): Loss: 0.0177 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](20/22): Loss: 0.0203 || Learning rate: lr=5e-05 || Timer: 0.2362 sec.
+===> Epoch[20](21/22): Loss: 0.0161 || Learning rate: lr=5e-05 || Timer: 0.2360 sec.
+===> Epoch[20](22/22): Loss: 0.0311 || Learning rate: lr=5e-05 || Timer: 0.1326 sec.
+===> Epoch 20 Complete: Avg. Loss: 0.0182
+===> Validation Loss: 0.0157
+Checkpoint saved to weights/tank_full/model_best.pth
+===> Epoch[21](1/22): Loss: 0.0180 || Learning rate: lr=2.5e-05 || Timer: 0.2374 sec.
+===> Epoch[21](2/22): Loss: 0.0168 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[21](3/22): Loss: 0.0260 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[21](4/22): Loss: 0.0192 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[21](5/22): Loss: 0.0207 || Learning rate: lr=2.5e-05 || Timer: 0.2360 sec.
+===> Epoch[21](6/22): Loss: 0.0182 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[21](7/22): Loss: 0.0160 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[21](8/22): Loss: 0.0211 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[21](9/22): Loss: 0.0169 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[21](10/22): Loss: 0.0201 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[21](11/22): Loss: 0.0224 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[21](12/22): Loss: 0.0180 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[21](13/22): Loss: 0.0186 || Learning rate: lr=2.5e-05 || Timer: 0.2369 sec.
+===> Epoch[21](14/22): Loss: 0.0180 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[21](15/22): Loss: 0.0197 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[21](16/22): Loss: 0.0178 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[21](17/22): Loss: 0.0179 || Learning rate: lr=2.5e-05 || Timer: 0.2360 sec.
+===> Epoch[21](18/22): Loss: 0.0149 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[21](19/22): Loss: 0.0205 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[21](20/22): Loss: 0.0155 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[21](21/22): Loss: 0.0156 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[21](22/22): Loss: 0.0125 || Learning rate: lr=2.5e-05 || Timer: 0.1326 sec.
+===> Epoch 21 Complete: Avg. Loss: 0.0184
+===> Validation Loss: 0.0167
+Checkpoint saved to weights/tank_full/epoch_21.pth
+===> Epoch[22](1/22): Loss: 0.0143 || Learning rate: lr=2.5e-05 || Timer: 0.2378 sec.
+===> Epoch[22](2/22): Loss: 0.0223 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[22](3/22): Loss: 0.0176 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[22](4/22): Loss: 0.0249 || Learning rate: lr=2.5e-05 || Timer: 0.2360 sec.
+===> Epoch[22](5/22): Loss: 0.0275 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[22](6/22): Loss: 0.0160 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[22](7/22): Loss: 0.0139 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[22](8/22): Loss: 0.0234 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[22](9/22): Loss: 0.0178 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[22](10/22): Loss: 0.0175 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[22](11/22): Loss: 0.0161 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[22](12/22): Loss: 0.0121 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[22](13/22): Loss: 0.0203 || Learning rate: lr=2.5e-05 || Timer: 0.2360 sec.
+===> Epoch[22](14/22): Loss: 0.0120 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[22](15/22): Loss: 0.0147 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[22](16/22): Loss: 0.0212 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[22](17/22): Loss: 0.0182 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[22](18/22): Loss: 0.0165 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[22](19/22): Loss: 0.0186 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[22](20/22): Loss: 0.0133 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[22](21/22): Loss: 0.0215 || Learning rate: lr=2.5e-05 || Timer: 0.2360 sec.
+===> Epoch[22](22/22): Loss: 0.0200 || Learning rate: lr=2.5e-05 || Timer: 0.1326 sec.
+===> Epoch 22 Complete: Avg. Loss: 0.0182
+===> Validation Loss: 0.0153
+Checkpoint saved to weights/tank_full/model_best.pth
+===> Epoch[23](1/22): Loss: 0.0174 || Learning rate: lr=2.5e-05 || Timer: 0.2378 sec.
+===> Epoch[23](2/22): Loss: 0.0212 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[23](3/22): Loss: 0.0172 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[23](4/22): Loss: 0.0139 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[23](5/22): Loss: 0.0194 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[23](6/22): Loss: 0.0122 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[23](7/22): Loss: 0.0168 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[23](8/22): Loss: 0.0167 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[23](9/22): Loss: 0.0218 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[23](10/22): Loss: 0.0199 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[23](11/22): Loss: 0.0194 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[23](12/22): Loss: 0.0173 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[23](13/22): Loss: 0.0250 || Learning rate: lr=2.5e-05 || Timer: 0.2367 sec.
+===> Epoch[23](14/22): Loss: 0.0165 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[23](15/22): Loss: 0.0148 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[23](16/22): Loss: 0.0148 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[23](17/22): Loss: 0.0187 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[23](18/22): Loss: 0.0138 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[23](19/22): Loss: 0.0206 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[23](20/22): Loss: 0.0145 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[23](21/22): Loss: 0.0186 || Learning rate: lr=2.5e-05 || Timer: 0.2360 sec.
+===> Epoch[23](22/22): Loss: 0.0147 || Learning rate: lr=2.5e-05 || Timer: 0.1325 sec.
+===> Epoch 23 Complete: Avg. Loss: 0.0175
+===> Validation Loss: 0.0160
+Checkpoint saved to weights/tank_full/epoch_23.pth
+===> Epoch[24](1/22): Loss: 0.0200 || Learning rate: lr=2.5e-05 || Timer: 0.2376 sec.
+===> Epoch[24](2/22): Loss: 0.0156 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[24](3/22): Loss: 0.0121 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[24](4/22): Loss: 0.0129 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[24](5/22): Loss: 0.0200 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[24](6/22): Loss: 0.0170 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[24](7/22): Loss: 0.0175 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[24](8/22): Loss: 0.0224 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[24](9/22): Loss: 0.0142 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[24](10/22): Loss: 0.0148 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[24](11/22): Loss: 0.0225 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[24](12/22): Loss: 0.0140 || Learning rate: lr=2.5e-05 || Timer: 0.2368 sec.
+===> Epoch[24](13/22): Loss: 0.0131 || Learning rate: lr=2.5e-05 || Timer: 0.2360 sec.
+===> Epoch[24](14/22): Loss: 0.0142 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[24](15/22): Loss: 0.0194 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[24](16/22): Loss: 0.0218 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[24](17/22): Loss: 0.0190 || Learning rate: lr=2.5e-05 || Timer: 0.2360 sec.
+===> Epoch[24](18/22): Loss: 0.0192 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[24](19/22): Loss: 0.0109 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[24](20/22): Loss: 0.0223 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[24](21/22): Loss: 0.0229 || Learning rate: lr=2.5e-05 || Timer: 0.2360 sec.
+===> Epoch[24](22/22): Loss: 0.0191 || Learning rate: lr=2.5e-05 || Timer: 0.1327 sec.
+===> Epoch 24 Complete: Avg. Loss: 0.0175
+===> Validation Loss: 0.0165
+===> Epoch[25](1/22): Loss: 0.0154 || Learning rate: lr=2.5e-05 || Timer: 0.2376 sec.
+===> Epoch[25](2/22): Loss: 0.0146 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[25](3/22): Loss: 0.0205 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[25](4/22): Loss: 0.0132 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[25](5/22): Loss: 0.0158 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[25](6/22): Loss: 0.0164 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[25](7/22): Loss: 0.0132 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[25](8/22): Loss: 0.0190 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[25](9/22): Loss: 0.0159 || Learning rate: lr=2.5e-05 || Timer: 0.2368 sec.
+===> Epoch[25](10/22): Loss: 0.0150 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[25](11/22): Loss: 0.0227 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[25](12/22): Loss: 0.0187 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[25](13/22): Loss: 0.0150 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[25](14/22): Loss: 0.0163 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[25](15/22): Loss: 0.0136 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[25](16/22): Loss: 0.0194 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[25](17/22): Loss: 0.0251 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[25](18/22): Loss: 0.0192 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[25](19/22): Loss: 0.0186 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[25](20/22): Loss: 0.0209 || Learning rate: lr=2.5e-05 || Timer: 0.2369 sec.
+===> Epoch[25](21/22): Loss: 0.0202 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[25](22/22): Loss: 0.0126 || Learning rate: lr=2.5e-05 || Timer: 0.1325 sec.
+===> Epoch 25 Complete: Avg. Loss: 0.0173
+===> Validation Loss: 0.0166
+Checkpoint saved to weights/tank_full/epoch_25.pth
+===> Epoch[26](1/22): Loss: 0.0148 || Learning rate: lr=2.5e-05 || Timer: 0.2377 sec.
+===> Epoch[26](2/22): Loss: 0.0197 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[26](3/22): Loss: 0.0192 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[26](4/22): Loss: 0.0122 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[26](5/22): Loss: 0.0157 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[26](6/22): Loss: 0.0195 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[26](7/22): Loss: 0.0127 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[26](8/22): Loss: 0.0126 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[26](9/22): Loss: 0.0176 || Learning rate: lr=2.5e-05 || Timer: 0.2370 sec.
+===> Epoch[26](10/22): Loss: 0.0176 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[26](11/22): Loss: 0.0194 || Learning rate: lr=2.5e-05 || Timer: 0.2368 sec.
+===> Epoch[26](12/22): Loss: 0.0209 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[26](13/22): Loss: 0.0177 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[26](14/22): Loss: 0.0172 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[26](15/22): Loss: 0.0254 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[26](16/22): Loss: 0.0180 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[26](17/22): Loss: 0.0175 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[26](18/22): Loss: 0.0153 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[26](19/22): Loss: 0.0139 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[26](20/22): Loss: 0.0154 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[26](21/22): Loss: 0.0175 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[26](22/22): Loss: 0.0119 || Learning rate: lr=2.5e-05 || Timer: 0.1327 sec.
+===> Epoch 26 Complete: Avg. Loss: 0.0169
+===> Validation Loss: 0.0161
+===> Epoch[27](1/22): Loss: 0.0180 || Learning rate: lr=2.5e-05 || Timer: 0.2373 sec.
+===> Epoch[27](2/22): Loss: 0.0151 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[27](3/22): Loss: 0.0179 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[27](4/22): Loss: 0.0169 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[27](5/22): Loss: 0.0179 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[27](6/22): Loss: 0.0165 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[27](7/22): Loss: 0.0185 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[27](8/22): Loss: 0.0179 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[27](9/22): Loss: 0.0183 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[27](10/22): Loss: 0.0267 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[27](11/22): Loss: 0.0146 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[27](12/22): Loss: 0.0177 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[27](13/22): Loss: 0.0180 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[27](14/22): Loss: 0.0204 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[27](15/22): Loss: 0.0179 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[27](16/22): Loss: 0.0143 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[27](17/22): Loss: 0.0169 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[27](18/22): Loss: 0.0172 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[27](19/22): Loss: 0.0199 || Learning rate: lr=2.5e-05 || Timer: 0.2367 sec.
+===> Epoch[27](20/22): Loss: 0.0124 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[27](21/22): Loss: 0.0141 || Learning rate: lr=2.5e-05 || Timer: 0.2367 sec.
+===> Epoch[27](22/22): Loss: 0.0198 || Learning rate: lr=2.5e-05 || Timer: 0.1328 sec.
+===> Epoch 27 Complete: Avg. Loss: 0.0176
+===> Validation Loss: 0.0151
+Checkpoint saved to weights/tank_full/model_best.pth
+Checkpoint saved to weights/tank_full/epoch_27.pth
+===> Epoch[28](1/22): Loss: 0.0147 || Learning rate: lr=2.5e-05 || Timer: 0.2373 sec.
+===> Epoch[28](2/22): Loss: 0.0184 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[28](3/22): Loss: 0.0120 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[28](4/22): Loss: 0.0172 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[28](5/22): Loss: 0.0218 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[28](6/22): Loss: 0.0126 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[28](7/22): Loss: 0.0147 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[28](8/22): Loss: 0.0128 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[28](9/22): Loss: 0.0117 || Learning rate: lr=2.5e-05 || Timer: 0.2362 sec.
+===> Epoch[28](10/22): Loss: 0.0156 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[28](11/22): Loss: 0.0168 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[28](12/22): Loss: 0.0129 || Learning rate: lr=2.5e-05 || Timer: 0.2367 sec.
+===> Epoch[28](13/22): Loss: 0.0194 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[28](14/22): Loss: 0.0218 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[28](15/22): Loss: 0.0158 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[28](16/22): Loss: 0.0220 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[28](17/22): Loss: 0.0209 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[28](18/22): Loss: 0.0211 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[28](19/22): Loss: 0.0229 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[28](20/22): Loss: 0.0137 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[28](21/22): Loss: 0.0181 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[28](22/22): Loss: 0.0226 || Learning rate: lr=2.5e-05 || Timer: 0.1328 sec.
+===> Epoch 28 Complete: Avg. Loss: 0.0172
+===> Validation Loss: 0.0165
+===> Epoch[29](1/22): Loss: 0.0169 || Learning rate: lr=2.5e-05 || Timer: 0.2373 sec.
+===> Epoch[29](2/22): Loss: 0.0214 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[29](3/22): Loss: 0.0237 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[29](4/22): Loss: 0.0178 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[29](5/22): Loss: 0.0142 || Learning rate: lr=2.5e-05 || Timer: 0.2363 sec.
+===> Epoch[29](6/22): Loss: 0.0141 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[29](7/22): Loss: 0.0194 || Learning rate: lr=2.5e-05 || Timer: 0.2368 sec.
+===> Epoch[29](8/22): Loss: 0.0134 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[29](9/22): Loss: 0.0140 || Learning rate: lr=2.5e-05 || Timer: 0.2370 sec.
+===> Epoch[29](10/22): Loss: 0.0158 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[29](11/22): Loss: 0.0135 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[29](12/22): Loss: 0.0159 || Learning rate: lr=2.5e-05 || Timer: 0.2367 sec.
+===> Epoch[29](13/22): Loss: 0.0163 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[29](14/22): Loss: 0.0141 || Learning rate: lr=2.5e-05 || Timer: 0.2368 sec.
+===> Epoch[29](15/22): Loss: 0.0171 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[29](16/22): Loss: 0.0117 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[29](17/22): Loss: 0.0279 || Learning rate: lr=2.5e-05 || Timer: 0.2368 sec.
+===> Epoch[29](18/22): Loss: 0.0160 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[29](19/22): Loss: 0.0233 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[29](20/22): Loss: 0.0206 || Learning rate: lr=2.5e-05 || Timer: 0.2368 sec.
+===> Epoch[29](21/22): Loss: 0.0192 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[29](22/22): Loss: 0.0117 || Learning rate: lr=2.5e-05 || Timer: 0.1327 sec.
+===> Epoch 29 Complete: Avg. Loss: 0.0172
+===> Validation Loss: 0.0140
+Checkpoint saved to weights/tank_full/model_best.pth
+Checkpoint saved to weights/tank_full/epoch_29.pth
+===> Epoch[30](1/22): Loss: 0.0153 || Learning rate: lr=2.5e-05 || Timer: 0.2375 sec.
+===> Epoch[30](2/22): Loss: 0.0127 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[30](3/22): Loss: 0.0120 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[30](4/22): Loss: 0.0099 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[30](5/22): Loss: 0.0199 || Learning rate: lr=2.5e-05 || Timer: 0.2364 sec.
+===> Epoch[30](6/22): Loss: 0.0166 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[30](7/22): Loss: 0.0156 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[30](8/22): Loss: 0.0141 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[30](9/22): Loss: 0.0158 || Learning rate: lr=2.5e-05 || Timer: 0.2367 sec.
+===> Epoch[30](10/22): Loss: 0.0171 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[30](11/22): Loss: 0.0209 || Learning rate: lr=2.5e-05 || Timer: 0.2368 sec.
+===> Epoch[30](12/22): Loss: 0.0232 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[30](13/22): Loss: 0.0168 || Learning rate: lr=2.5e-05 || Timer: 0.2367 sec.
+===> Epoch[30](14/22): Loss: 0.0213 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[30](15/22): Loss: 0.0206 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[30](16/22): Loss: 0.0182 || Learning rate: lr=2.5e-05 || Timer: 0.2368 sec.
+===> Epoch[30](17/22): Loss: 0.0216 || Learning rate: lr=2.5e-05 || Timer: 0.2367 sec.
+===> Epoch[30](18/22): Loss: 0.0204 || Learning rate: lr=2.5e-05 || Timer: 0.2365 sec.
+===> Epoch[30](19/22): Loss: 0.0183 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[30](20/22): Loss: 0.0149 || Learning rate: lr=2.5e-05 || Timer: 0.2366 sec.
+===> Epoch[30](21/22): Loss: 0.0119 || Learning rate: lr=2.5e-05 || Timer: 0.2361 sec.
+===> Epoch[30](22/22): Loss: 0.0173 || Learning rate: lr=2.5e-05 || Timer: 0.1329 sec.
+===> Epoch 30 Complete: Avg. Loss: 0.0170
+===> Validation Loss: 0.0156
+===> Epoch[31](1/22): Loss: 0.0138 || Learning rate: lr=1.25e-05 || Timer: 0.2381 sec.
+===> Epoch[31](2/22): Loss: 0.0133 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[31](3/22): Loss: 0.0171 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[31](4/22): Loss: 0.0139 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[31](5/22): Loss: 0.0181 || Learning rate: lr=1.25e-05 || Timer: 0.2372 sec.
+===> Epoch[31](6/22): Loss: 0.0178 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[31](7/22): Loss: 0.0143 || Learning rate: lr=1.25e-05 || Timer: 0.2368 sec.
+===> Epoch[31](8/22): Loss: 0.0267 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[31](9/22): Loss: 0.0169 || Learning rate: lr=1.25e-05 || Timer: 0.2370 sec.
+===> Epoch[31](10/22): Loss: 0.0105 || Learning rate: lr=1.25e-05 || Timer: 0.2368 sec.
+===> Epoch[31](11/22): Loss: 0.0167 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[31](12/22): Loss: 0.0175 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[31](13/22): Loss: 0.0160 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[31](14/22): Loss: 0.0193 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[31](15/22): Loss: 0.0237 || Learning rate: lr=1.25e-05 || Timer: 0.2370 sec.
+===> Epoch[31](16/22): Loss: 0.0178 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[31](17/22): Loss: 0.0128 || Learning rate: lr=1.25e-05 || Timer: 0.2368 sec.
+===> Epoch[31](18/22): Loss: 0.0142 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[31](19/22): Loss: 0.0160 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[31](20/22): Loss: 0.0198 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[31](21/22): Loss: 0.0206 || Learning rate: lr=1.25e-05 || Timer: 0.2363 sec.
+===> Epoch[31](22/22): Loss: 0.0148 || Learning rate: lr=1.25e-05 || Timer: 0.1328 sec.
+===> Epoch 31 Complete: Avg. Loss: 0.0169
+===> Validation Loss: 0.0153
+Checkpoint saved to weights/tank_full/epoch_31.pth
+===> Epoch[32](1/22): Loss: 0.0155 || Learning rate: lr=1.25e-05 || Timer: 0.2376 sec.
+===> Epoch[32](2/22): Loss: 0.0108 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[32](3/22): Loss: 0.0153 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[32](4/22): Loss: 0.0110 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[32](5/22): Loss: 0.0230 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[32](6/22): Loss: 0.0174 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[32](7/22): Loss: 0.0152 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[32](8/22): Loss: 0.0225 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[32](9/22): Loss: 0.0174 || Learning rate: lr=1.25e-05 || Timer: 0.2362 sec.
+===> Epoch[32](10/22): Loss: 0.0181 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[32](11/22): Loss: 0.0164 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[32](12/22): Loss: 0.0137 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[32](13/22): Loss: 0.0252 || Learning rate: lr=1.25e-05 || Timer: 0.2363 sec.
+===> Epoch[32](14/22): Loss: 0.0177 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[32](15/22): Loss: 0.0199 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[32](16/22): Loss: 0.0144 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[32](17/22): Loss: 0.0159 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[32](18/22): Loss: 0.0164 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[32](19/22): Loss: 0.0205 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[32](20/22): Loss: 0.0163 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[32](21/22): Loss: 0.0149 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[32](22/22): Loss: 0.0161 || Learning rate: lr=1.25e-05 || Timer: 0.1330 sec.
+===> Epoch 32 Complete: Avg. Loss: 0.0170
+===> Validation Loss: 0.0144
+===> Epoch[33](1/22): Loss: 0.0172 || Learning rate: lr=1.25e-05 || Timer: 0.2380 sec.
+===> Epoch[33](2/22): Loss: 0.0140 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[33](3/22): Loss: 0.0190 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[33](4/22): Loss: 0.0160 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[33](5/22): Loss: 0.0170 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[33](6/22): Loss: 0.0216 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[33](7/22): Loss: 0.0203 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[33](8/22): Loss: 0.0122 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[33](9/22): Loss: 0.0166 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[33](10/22): Loss: 0.0185 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[33](11/22): Loss: 0.0157 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[33](12/22): Loss: 0.0203 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[33](13/22): Loss: 0.0144 || Learning rate: lr=1.25e-05 || Timer: 0.2370 sec.
+===> Epoch[33](14/22): Loss: 0.0190 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[33](15/22): Loss: 0.0151 || Learning rate: lr=1.25e-05 || Timer: 0.2368 sec.
+===> Epoch[33](16/22): Loss: 0.0180 || Learning rate: lr=1.25e-05 || Timer: 0.2371 sec.
+===> Epoch[33](17/22): Loss: 0.0206 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[33](18/22): Loss: 0.0199 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[33](19/22): Loss: 0.0185 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[33](20/22): Loss: 0.0140 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[33](21/22): Loss: 0.0163 || Learning rate: lr=1.25e-05 || Timer: 0.2363 sec.
+===> Epoch[33](22/22): Loss: 0.0204 || Learning rate: lr=1.25e-05 || Timer: 0.1328 sec.
+===> Epoch 33 Complete: Avg. Loss: 0.0175
+===> Validation Loss: 0.0173
+Checkpoint saved to weights/tank_full/epoch_33.pth
+===> Epoch[34](1/22): Loss: 0.0117 || Learning rate: lr=1.25e-05 || Timer: 0.2376 sec.
+===> Epoch[34](2/22): Loss: 0.0116 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[34](3/22): Loss: 0.0134 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[34](4/22): Loss: 0.0167 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[34](5/22): Loss: 0.0159 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[34](6/22): Loss: 0.0201 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[34](7/22): Loss: 0.0133 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[34](8/22): Loss: 0.0170 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[34](9/22): Loss: 0.0145 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[34](10/22): Loss: 0.0159 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[34](11/22): Loss: 0.0229 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[34](12/22): Loss: 0.0227 || Learning rate: lr=1.25e-05 || Timer: 0.2371 sec.
+===> Epoch[34](13/22): Loss: 0.0137 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[34](14/22): Loss: 0.0248 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[34](15/22): Loss: 0.0109 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[34](16/22): Loss: 0.0165 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[34](17/22): Loss: 0.0185 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[34](18/22): Loss: 0.0139 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[34](19/22): Loss: 0.0133 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[34](20/22): Loss: 0.0174 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[34](21/22): Loss: 0.0133 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[34](22/22): Loss: 0.0132 || Learning rate: lr=1.25e-05 || Timer: 0.1328 sec.
+===> Epoch 34 Complete: Avg. Loss: 0.0160
+===> Validation Loss: 0.0147
+===> Epoch[35](1/22): Loss: 0.0146 || Learning rate: lr=1.25e-05 || Timer: 0.2378 sec.
+===> Epoch[35](2/22): Loss: 0.0140 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[35](3/22): Loss: 0.0143 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[35](4/22): Loss: 0.0149 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[35](5/22): Loss: 0.0177 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[35](6/22): Loss: 0.0160 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[35](7/22): Loss: 0.0219 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[35](8/22): Loss: 0.0200 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[35](9/22): Loss: 0.0161 || Learning rate: lr=1.25e-05 || Timer: 0.2363 sec.
+===> Epoch[35](10/22): Loss: 0.0188 || Learning rate: lr=1.25e-05 || Timer: 0.3234 sec.
+===> Epoch[35](11/22): Loss: 0.0183 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[35](12/22): Loss: 0.0185 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[35](13/22): Loss: 0.0211 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[35](14/22): Loss: 0.0148 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[35](15/22): Loss: 0.0157 || Learning rate: lr=1.25e-05 || Timer: 0.2368 sec.
+===> Epoch[35](16/22): Loss: 0.0137 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[35](17/22): Loss: 0.0142 || Learning rate: lr=1.25e-05 || Timer: 0.2368 sec.
+===> Epoch[35](18/22): Loss: 0.0152 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[35](19/22): Loss: 0.0109 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[35](20/22): Loss: 0.0184 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[35](21/22): Loss: 0.0157 || Learning rate: lr=1.25e-05 || Timer: 0.2363 sec.
+===> Epoch[35](22/22): Loss: 0.0167 || Learning rate: lr=1.25e-05 || Timer: 0.1328 sec.
+===> Epoch 35 Complete: Avg. Loss: 0.0164
+===> Validation Loss: 0.0154
+Checkpoint saved to weights/tank_full/epoch_35.pth
+===> Epoch[36](1/22): Loss: 0.0138 || Learning rate: lr=1.25e-05 || Timer: 0.2376 sec.
+===> Epoch[36](2/22): Loss: 0.0188 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[36](3/22): Loss: 0.0192 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[36](4/22): Loss: 0.0146 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[36](5/22): Loss: 0.0161 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[36](6/22): Loss: 0.0137 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[36](7/22): Loss: 0.0223 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[36](8/22): Loss: 0.0178 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[36](9/22): Loss: 0.0135 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[36](10/22): Loss: 0.0131 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[36](11/22): Loss: 0.0144 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[36](12/22): Loss: 0.0147 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[36](13/22): Loss: 0.0141 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[36](14/22): Loss: 0.0150 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[36](15/22): Loss: 0.0148 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[36](16/22): Loss: 0.0184 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[36](17/22): Loss: 0.0133 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[36](18/22): Loss: 0.0164 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[36](19/22): Loss: 0.0216 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[36](20/22): Loss: 0.0271 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[36](21/22): Loss: 0.0200 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[36](22/22): Loss: 0.0208 || Learning rate: lr=1.25e-05 || Timer: 0.1328 sec.
+===> Epoch 36 Complete: Avg. Loss: 0.0170
+===> Validation Loss: 0.0152
+===> Epoch[37](1/22): Loss: 0.0186 || Learning rate: lr=1.25e-05 || Timer: 0.2379 sec.
+===> Epoch[37](2/22): Loss: 0.0141 || Learning rate: lr=1.25e-05 || Timer: 0.2368 sec.
+===> Epoch[37](3/22): Loss: 0.0121 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[37](4/22): Loss: 0.0118 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[37](5/22): Loss: 0.0116 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[37](6/22): Loss: 0.0154 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[37](7/22): Loss: 0.0203 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[37](8/22): Loss: 0.0131 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[37](9/22): Loss: 0.0200 || Learning rate: lr=1.25e-05 || Timer: 0.2376 sec.
+===> Epoch[37](10/22): Loss: 0.0159 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[37](11/22): Loss: 0.0208 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[37](12/22): Loss: 0.0131 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[37](13/22): Loss: 0.0165 || Learning rate: lr=1.25e-05 || Timer: 0.2371 sec.
+===> Epoch[37](14/22): Loss: 0.0176 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[37](15/22): Loss: 0.0153 || Learning rate: lr=1.25e-05 || Timer: 0.2368 sec.
+===> Epoch[37](16/22): Loss: 0.0204 || Learning rate: lr=1.25e-05 || Timer: 0.2368 sec.
+===> Epoch[37](17/22): Loss: 0.0208 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[37](18/22): Loss: 0.0174 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[37](19/22): Loss: 0.0195 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[37](20/22): Loss: 0.0168 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[37](21/22): Loss: 0.0138 || Learning rate: lr=1.25e-05 || Timer: 0.2363 sec.
+===> Epoch[37](22/22): Loss: 0.0201 || Learning rate: lr=1.25e-05 || Timer: 0.1329 sec.
+===> Epoch 37 Complete: Avg. Loss: 0.0166
+===> Validation Loss: 0.0156
+Checkpoint saved to weights/tank_full/epoch_37.pth
+===> Epoch[38](1/22): Loss: 0.0151 || Learning rate: lr=1.25e-05 || Timer: 0.2376 sec.
+===> Epoch[38](2/22): Loss: 0.0194 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[38](3/22): Loss: 0.0172 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[38](4/22): Loss: 0.0164 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[38](5/22): Loss: 0.0134 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[38](6/22): Loss: 0.0162 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[38](7/22): Loss: 0.0236 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[38](8/22): Loss: 0.0150 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[38](9/22): Loss: 0.0162 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[38](10/22): Loss: 0.0159 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[38](11/22): Loss: 0.0167 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[38](12/22): Loss: 0.0166 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[38](13/22): Loss: 0.0136 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[38](14/22): Loss: 0.0168 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[38](15/22): Loss: 0.0233 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[38](16/22): Loss: 0.0146 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[38](17/22): Loss: 0.0160 || Learning rate: lr=1.25e-05 || Timer: 0.2362 sec.
+===> Epoch[38](18/22): Loss: 0.0169 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[38](19/22): Loss: 0.0184 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[38](20/22): Loss: 0.0125 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[38](21/22): Loss: 0.0227 || Learning rate: lr=1.25e-05 || Timer: 0.2363 sec.
+===> Epoch[38](22/22): Loss: 0.0272 || Learning rate: lr=1.25e-05 || Timer: 0.1329 sec.
+===> Epoch 38 Complete: Avg. Loss: 0.0174
+===> Validation Loss: 0.0166
+===> Epoch[39](1/22): Loss: 0.0226 || Learning rate: lr=1.25e-05 || Timer: 0.2376 sec.
+===> Epoch[39](2/22): Loss: 0.0165 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[39](3/22): Loss: 0.0186 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[39](4/22): Loss: 0.0150 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[39](5/22): Loss: 0.0123 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[39](6/22): Loss: 0.0226 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[39](7/22): Loss: 0.0195 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[39](8/22): Loss: 0.0135 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[39](9/22): Loss: 0.0121 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[39](10/22): Loss: 0.0166 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[39](11/22): Loss: 0.0133 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[39](12/22): Loss: 0.0186 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[39](13/22): Loss: 0.0159 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[39](14/22): Loss: 0.0163 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[39](15/22): Loss: 0.0142 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[39](16/22): Loss: 0.0169 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[39](17/22): Loss: 0.0186 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[39](18/22): Loss: 0.0147 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[39](19/22): Loss: 0.0138 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[39](20/22): Loss: 0.0129 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[39](21/22): Loss: 0.0168 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[39](22/22): Loss: 0.0183 || Learning rate: lr=1.25e-05 || Timer: 0.1329 sec.
+===> Epoch 39 Complete: Avg. Loss: 0.0164
+===> Validation Loss: 0.0176
+Checkpoint saved to weights/tank_full/epoch_39.pth
+===> Epoch[40](1/22): Loss: 0.0137 || Learning rate: lr=1.25e-05 || Timer: 0.2387 sec.
+===> Epoch[40](2/22): Loss: 0.0170 || Learning rate: lr=1.25e-05 || Timer: 0.2372 sec.
+===> Epoch[40](3/22): Loss: 0.0138 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[40](4/22): Loss: 0.0169 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[40](5/22): Loss: 0.0183 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[40](6/22): Loss: 0.0142 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[40](7/22): Loss: 0.0197 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[40](8/22): Loss: 0.0188 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[40](9/22): Loss: 0.0162 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[40](10/22): Loss: 0.0123 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[40](11/22): Loss: 0.0162 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[40](12/22): Loss: 0.0175 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[40](13/22): Loss: 0.0189 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[40](14/22): Loss: 0.0181 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[40](15/22): Loss: 0.0184 || Learning rate: lr=1.25e-05 || Timer: 0.2367 sec.
+===> Epoch[40](16/22): Loss: 0.0132 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[40](17/22): Loss: 0.0149 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[40](18/22): Loss: 0.0177 || Learning rate: lr=1.25e-05 || Timer: 0.2366 sec.
+===> Epoch[40](19/22): Loss: 0.0185 || Learning rate: lr=1.25e-05 || Timer: 0.2365 sec.
+===> Epoch[40](20/22): Loss: 0.0130 || Learning rate: lr=1.25e-05 || Timer: 0.2369 sec.
+===> Epoch[40](21/22): Loss: 0.0168 || Learning rate: lr=1.25e-05 || Timer: 0.2364 sec.
+===> Epoch[40](22/22): Loss: 0.0169 || Learning rate: lr=1.25e-05 || Timer: 0.1330 sec.
+===> Epoch 40 Complete: Avg. Loss: 0.0164
+===> Validation Loss: 0.0172
+===> Epoch[41](1/22): Loss: 0.0244 || Learning rate: lr=6.25e-06 || Timer: 0.2376 sec.
+===> Epoch[41](2/22): Loss: 0.0232 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[41](3/22): Loss: 0.0151 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](4/22): Loss: 0.0157 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](5/22): Loss: 0.0170 || Learning rate: lr=6.25e-06 || Timer: 0.2371 sec.
+===> Epoch[41](6/22): Loss: 0.0137 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](7/22): Loss: 0.0142 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](8/22): Loss: 0.0165 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](9/22): Loss: 0.0170 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[41](10/22): Loss: 0.0149 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[41](11/22): Loss: 0.0146 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](12/22): Loss: 0.0164 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[41](13/22): Loss: 0.0220 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[41](14/22): Loss: 0.0138 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](15/22): Loss: 0.0198 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](16/22): Loss: 0.0157 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[41](17/22): Loss: 0.0161 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[41](18/22): Loss: 0.0152 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](19/22): Loss: 0.0191 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[41](20/22): Loss: 0.0129 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[41](21/22): Loss: 0.0143 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[41](22/22): Loss: 0.0177 || Learning rate: lr=6.25e-06 || Timer: 0.1328 sec.
+===> Epoch 41 Complete: Avg. Loss: 0.0168
+===> Validation Loss: 0.0146
+Checkpoint saved to weights/tank_full/epoch_41.pth
+===> Epoch[42](1/22): Loss: 0.0153 || Learning rate: lr=6.25e-06 || Timer: 0.2385 sec.
+===> Epoch[42](2/22): Loss: 0.0189 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[42](3/22): Loss: 0.0165 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[42](4/22): Loss: 0.0109 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[42](5/22): Loss: 0.0210 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[42](6/22): Loss: 0.0184 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[42](7/22): Loss: 0.0119 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[42](8/22): Loss: 0.0129 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[42](9/22): Loss: 0.0183 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[42](10/22): Loss: 0.0254 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[42](11/22): Loss: 0.0163 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[42](12/22): Loss: 0.0203 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[42](13/22): Loss: 0.0174 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[42](14/22): Loss: 0.0171 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[42](15/22): Loss: 0.0150 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[42](16/22): Loss: 0.0127 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[42](17/22): Loss: 0.0195 || Learning rate: lr=6.25e-06 || Timer: 0.2363 sec.
+===> Epoch[42](18/22): Loss: 0.0132 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[42](19/22): Loss: 0.0116 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[42](20/22): Loss: 0.0123 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[42](21/22): Loss: 0.0182 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[42](22/22): Loss: 0.0172 || Learning rate: lr=6.25e-06 || Timer: 0.1328 sec.
+===> Epoch 42 Complete: Avg. Loss: 0.0164
+===> Validation Loss: 0.0184
+===> Epoch[43](1/22): Loss: 0.0203 || Learning rate: lr=6.25e-06 || Timer: 0.2378 sec.
+===> Epoch[43](2/22): Loss: 0.0214 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[43](3/22): Loss: 0.0174 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[43](4/22): Loss: 0.0193 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[43](5/22): Loss: 0.0150 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[43](6/22): Loss: 0.0129 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[43](7/22): Loss: 0.0169 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[43](8/22): Loss: 0.0149 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[43](9/22): Loss: 0.0149 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[43](10/22): Loss: 0.0135 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[43](11/22): Loss: 0.0149 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[43](12/22): Loss: 0.0238 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[43](13/22): Loss: 0.0156 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[43](14/22): Loss: 0.0111 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[43](15/22): Loss: 0.0152 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[43](16/22): Loss: 0.0170 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[43](17/22): Loss: 0.0127 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[43](18/22): Loss: 0.0140 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[43](19/22): Loss: 0.0136 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[43](20/22): Loss: 0.0166 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[43](21/22): Loss: 0.0148 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[43](22/22): Loss: 0.0259 || Learning rate: lr=6.25e-06 || Timer: 0.1327 sec.
+===> Epoch 43 Complete: Avg. Loss: 0.0164
+===> Validation Loss: 0.0141
+Checkpoint saved to weights/tank_full/epoch_43.pth
+===> Epoch[44](1/22): Loss: 0.0191 || Learning rate: lr=6.25e-06 || Timer: 0.2378 sec.
+===> Epoch[44](2/22): Loss: 0.0169 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[44](3/22): Loss: 0.0175 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[44](4/22): Loss: 0.0158 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[44](5/22): Loss: 0.0107 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[44](6/22): Loss: 0.0155 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[44](7/22): Loss: 0.0132 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[44](8/22): Loss: 0.0224 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[44](9/22): Loss: 0.0174 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[44](10/22): Loss: 0.0221 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[44](11/22): Loss: 0.0150 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[44](12/22): Loss: 0.0165 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[44](13/22): Loss: 0.0111 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[44](14/22): Loss: 0.0147 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[44](15/22): Loss: 0.0142 || Learning rate: lr=6.25e-06 || Timer: 0.2371 sec.
+===> Epoch[44](16/22): Loss: 0.0154 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[44](17/22): Loss: 0.0186 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[44](18/22): Loss: 0.0220 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[44](19/22): Loss: 0.0145 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[44](20/22): Loss: 0.0216 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[44](21/22): Loss: 0.0202 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[44](22/22): Loss: 0.0140 || Learning rate: lr=6.25e-06 || Timer: 0.1330 sec.
+===> Epoch 44 Complete: Avg. Loss: 0.0168
+===> Validation Loss: 0.0167
+===> Epoch[45](1/22): Loss: 0.0131 || Learning rate: lr=6.25e-06 || Timer: 0.2376 sec.
+===> Epoch[45](2/22): Loss: 0.0173 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[45](3/22): Loss: 0.0171 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[45](4/22): Loss: 0.0121 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[45](5/22): Loss: 0.0152 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[45](6/22): Loss: 0.0142 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[45](7/22): Loss: 0.0156 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[45](8/22): Loss: 0.0143 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[45](9/22): Loss: 0.0154 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[45](10/22): Loss: 0.0136 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[45](11/22): Loss: 0.0204 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[45](12/22): Loss: 0.0153 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[45](13/22): Loss: 0.0176 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[45](14/22): Loss: 0.0179 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[45](15/22): Loss: 0.0180 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[45](16/22): Loss: 0.0174 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[45](17/22): Loss: 0.0174 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[45](18/22): Loss: 0.0125 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[45](19/22): Loss: 0.0206 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[45](20/22): Loss: 0.0176 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[45](21/22): Loss: 0.0165 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[45](22/22): Loss: 0.0145 || Learning rate: lr=6.25e-06 || Timer: 0.1328 sec.
+===> Epoch 45 Complete: Avg. Loss: 0.0161
+===> Validation Loss: 0.0146
+Checkpoint saved to weights/tank_full/epoch_45.pth
+===> Epoch[46](1/22): Loss: 0.0202 || Learning rate: lr=6.25e-06 || Timer: 0.2378 sec.
+===> Epoch[46](2/22): Loss: 0.0198 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[46](3/22): Loss: 0.0150 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[46](4/22): Loss: 0.0144 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[46](5/22): Loss: 0.0180 || Learning rate: lr=6.25e-06 || Timer: 0.2370 sec.
+===> Epoch[46](6/22): Loss: 0.0172 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[46](7/22): Loss: 0.0154 || Learning rate: lr=6.25e-06 || Timer: 0.2371 sec.
+===> Epoch[46](8/22): Loss: 0.0161 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[46](9/22): Loss: 0.0210 || Learning rate: lr=6.25e-06 || Timer: 0.2371 sec.
+===> Epoch[46](10/22): Loss: 0.0104 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[46](11/22): Loss: 0.0171 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[46](12/22): Loss: 0.0200 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[46](13/22): Loss: 0.0189 || Learning rate: lr=6.25e-06 || Timer: 0.2370 sec.
+===> Epoch[46](14/22): Loss: 0.0174 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[46](15/22): Loss: 0.0220 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[46](16/22): Loss: 0.0110 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[46](17/22): Loss: 0.0206 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[46](18/22): Loss: 0.0155 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[46](19/22): Loss: 0.0127 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[46](20/22): Loss: 0.0122 || Learning rate: lr=6.25e-06 || Timer: 0.2370 sec.
+===> Epoch[46](21/22): Loss: 0.0120 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[46](22/22): Loss: 0.0130 || Learning rate: lr=6.25e-06 || Timer: 0.1329 sec.
+===> Epoch 46 Complete: Avg. Loss: 0.0164
+===> Validation Loss: 0.0140
+Checkpoint saved to weights/tank_full/model_best.pth
+===> Epoch[47](1/22): Loss: 0.0155 || Learning rate: lr=6.25e-06 || Timer: 0.2377 sec.
+===> Epoch[47](2/22): Loss: 0.0123 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[47](3/22): Loss: 0.0173 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[47](4/22): Loss: 0.0140 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[47](5/22): Loss: 0.0120 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[47](6/22): Loss: 0.0136 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[47](7/22): Loss: 0.0146 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[47](8/22): Loss: 0.0166 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[47](9/22): Loss: 0.0248 || Learning rate: lr=6.25e-06 || Timer: 0.2370 sec.
+===> Epoch[47](10/22): Loss: 0.0171 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[47](11/22): Loss: 0.0138 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[47](12/22): Loss: 0.0158 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[47](13/22): Loss: 0.0158 || Learning rate: lr=6.25e-06 || Timer: 0.2370 sec.
+===> Epoch[47](14/22): Loss: 0.0142 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[47](15/22): Loss: 0.0163 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[47](16/22): Loss: 0.0203 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[47](17/22): Loss: 0.0089 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[47](18/22): Loss: 0.0124 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[47](19/22): Loss: 0.0166 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[47](20/22): Loss: 0.0169 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[47](21/22): Loss: 0.0179 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[47](22/22): Loss: 0.0287 || Learning rate: lr=6.25e-06 || Timer: 0.1328 sec.
+===> Epoch 47 Complete: Avg. Loss: 0.0162
+===> Validation Loss: 0.0137
+Checkpoint saved to weights/tank_full/model_best.pth
+Checkpoint saved to weights/tank_full/epoch_47.pth
+===> Epoch[48](1/22): Loss: 0.0145 || Learning rate: lr=6.25e-06 || Timer: 0.2380 sec.
+===> Epoch[48](2/22): Loss: 0.0170 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[48](3/22): Loss: 0.0160 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[48](4/22): Loss: 0.0170 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[48](5/22): Loss: 0.0230 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[48](6/22): Loss: 0.0127 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[48](7/22): Loss: 0.0136 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[48](8/22): Loss: 0.0142 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[48](9/22): Loss: 0.0135 || Learning rate: lr=6.25e-06 || Timer: 0.2370 sec.
+===> Epoch[48](10/22): Loss: 0.0208 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[48](11/22): Loss: 0.0123 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[48](12/22): Loss: 0.0189 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[48](13/22): Loss: 0.0149 || Learning rate: lr=6.25e-06 || Timer: 0.2370 sec.
+===> Epoch[48](14/22): Loss: 0.0110 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[48](15/22): Loss: 0.0151 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[48](16/22): Loss: 0.0154 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[48](17/22): Loss: 0.0147 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[48](18/22): Loss: 0.0221 || Learning rate: lr=6.25e-06 || Timer: 0.2370 sec.
+===> Epoch[48](19/22): Loss: 0.0158 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[48](20/22): Loss: 0.0193 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[48](21/22): Loss: 0.0181 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[48](22/22): Loss: 0.0152 || Learning rate: lr=6.25e-06 || Timer: 0.1327 sec.
+===> Epoch 48 Complete: Avg. Loss: 0.0161
+===> Validation Loss: 0.0136
+Checkpoint saved to weights/tank_full/model_best.pth
+===> Epoch[49](1/22): Loss: 0.0209 || Learning rate: lr=6.25e-06 || Timer: 0.2378 sec.
+===> Epoch[49](2/22): Loss: 0.0106 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[49](3/22): Loss: 0.0174 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[49](4/22): Loss: 0.0161 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[49](5/22): Loss: 0.0210 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[49](6/22): Loss: 0.0153 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[49](7/22): Loss: 0.0174 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[49](8/22): Loss: 0.0126 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[49](9/22): Loss: 0.0147 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[49](10/22): Loss: 0.0106 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[49](11/22): Loss: 0.0169 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[49](12/22): Loss: 0.0236 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[49](13/22): Loss: 0.0166 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[49](14/22): Loss: 0.0126 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[49](15/22): Loss: 0.0146 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[49](16/22): Loss: 0.0216 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[49](17/22): Loss: 0.0173 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[49](18/22): Loss: 0.0119 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[49](19/22): Loss: 0.0213 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[49](20/22): Loss: 0.0186 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[49](21/22): Loss: 0.0169 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[49](22/22): Loss: 0.0138 || Learning rate: lr=6.25e-06 || Timer: 0.1327 sec.
+===> Epoch 49 Complete: Avg. Loss: 0.0165
+===> Validation Loss: 0.0153
+Checkpoint saved to weights/tank_full/epoch_49.pth
+===> Epoch[50](1/22): Loss: 0.0168 || Learning rate: lr=6.25e-06 || Timer: 0.2377 sec.
+===> Epoch[50](2/22): Loss: 0.0111 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[50](3/22): Loss: 0.0168 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[50](4/22): Loss: 0.0143 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[50](5/22): Loss: 0.0231 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[50](6/22): Loss: 0.0166 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[50](7/22): Loss: 0.0203 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[50](8/22): Loss: 0.0100 || Learning rate: lr=6.25e-06 || Timer: 0.2367 sec.
+===> Epoch[50](9/22): Loss: 0.0181 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[50](10/22): Loss: 0.0157 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[50](11/22): Loss: 0.0111 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[50](12/22): Loss: 0.0175 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[50](13/22): Loss: 0.0232 || Learning rate: lr=6.25e-06 || Timer: 0.2369 sec.
+===> Epoch[50](14/22): Loss: 0.0183 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[50](15/22): Loss: 0.0128 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[50](16/22): Loss: 0.0183 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[50](17/22): Loss: 0.0133 || Learning rate: lr=6.25e-06 || Timer: 0.2363 sec.
+===> Epoch[50](18/22): Loss: 0.0128 || Learning rate: lr=6.25e-06 || Timer: 0.2364 sec.
+===> Epoch[50](19/22): Loss: 0.0143 || Learning rate: lr=6.25e-06 || Timer: 0.2365 sec.
+===> Epoch[50](20/22): Loss: 0.0177 || Learning rate: lr=6.25e-06 || Timer: 0.2366 sec.
+===> Epoch[50](21/22): Loss: 0.0156 || Learning rate: lr=6.25e-06 || Timer: 0.2368 sec.
+===> Epoch[50](22/22): Loss: 0.0215 || Learning rate: lr=6.25e-06 || Timer: 0.1328 sec.
+===> Epoch 50 Complete: Avg. Loss: 0.0163
+===> Validation Loss: 0.0158
